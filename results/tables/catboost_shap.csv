@@ -1,0 +1,14 @@
+﻿feature,mean_abs_shap
+residual,7.5035
+solar,3.5759
+renewable,3.5351
+trend,2.7545
+day,1.4197
+load_2da,1.2962
+weekday,1.1918
+HE,1.0479
+wind,0.946
+load_7da,0.5321
+month,0.3159
+weekend,0.1951
+holiday,0.0534

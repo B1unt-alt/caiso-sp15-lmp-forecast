@@ -1,0 +1,36 @@
+# 原始数据（体积大，可用 scripts/download_caiso_data.py 重新下载）
+data_raw/oasis/
+data_raw/todays_outlook/
+data_raw/combined_backup*/
+data_raw/experiments/ref/
+CAISO_SP15_weather/
+*.zip
+
+# 运行时产物
+outputs/
+__pycache__/
+*.py[cod]
+*.log
+.ipynb_checkpoints/
+
+# 提交件草稿
+_candidates/
+_history/
+_format_test/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地环境与密钥
+.venv/
+venv/
+.env
+*.local.json
+
+# 比赛材料（不随代码分发）
+预测pdf/

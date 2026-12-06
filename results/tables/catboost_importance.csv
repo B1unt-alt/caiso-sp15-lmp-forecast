@@ -1,0 +1,14 @@
+﻿feature,importance
+residual,48.515
+solar,11.019
+trend,9.513
+load_2da,7.909
+renewable,7.847
+day,5.531
+weekday,3.026
+wind,2.463
+HE,2.087
+load_7da,0.904
+month,0.835
+weekend,0.263
+holiday,0.09

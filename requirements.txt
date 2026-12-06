@@ -1,0 +1,11 @@
+# Python 3.13.9（已在 3.13 上实测；3.10+ 应可运行）
+pandas==2.3.3
+numpy==2.3.5
+catboost==1.2.10
+lightgbm==4.7.0
+scikit-learn==1.7.2
+matplotlib>=3.9
+requests>=2.32
+
+# 仅生成 PDF 手册时需要
+reportlab>=4.0
