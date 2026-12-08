@@ -1,0 +1,13 @@
+{
+  "partition": {
+    "b1": 16,
+    "b2": 16
+  },
+  "features": {
+    "early": "prod",
+    "mid": "prod",
+    "eve": "blockstat"
+  },
+  "model": "3 seeds, 70% CatBoost(600/0.08/d4) + 30% LGB(200/0.05/leaves8/d3)",
+  "train": ">=2026-09-01 & <D, plus same-month 2024/2025"
+}

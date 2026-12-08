@@ -335,7 +335,9 @@ class CodeBlock(Flowable):
 
     def __init__(self, lines: list[str], width: float):
         super().__init__()
-        self.lines = lines or [""]
+        # 代码块直接用 canvas 画字，不经过 inline()/esc()，这里单独做字符替换
+        self.lines = [ln.replace("−", "-").replace(" ", " ")
+                      for ln in (lines or [""])]
         self.width = width
         self.pad = 7
         self.font_size = 8.3
